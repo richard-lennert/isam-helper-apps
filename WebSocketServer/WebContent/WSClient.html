@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+
+<!--
+  Copyright (c) 2026 Richard Lennert
+  SPDX-License-Identifier: MIT
+-->
+
+<html>
+<head>
+<meta charset="UTF-8">
+<title>WebSocket Tester</title>
+</head>
+<body>
+	<form>
+		<input id="message" type="text">
+		<input onclick="wsSendMessage();" value="Send" type="button">
+		<input onclick="wsOpenConnection();" value="Connect" type="button">
+		<input onclick="wsCloseConnection();" value="Disconnect" type="button">
+	</form>
+	<textarea id="echoText" rows="25" cols="100"></textarea>
+	<script type="text/javascript" src="scripts.js"></script>
+</body>
+</html>
